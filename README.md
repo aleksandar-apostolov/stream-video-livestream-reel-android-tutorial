@@ -4,7 +4,7 @@ This sample Android project shows how to build a TikTok-style feed that plays a 
 
 ## Getting Started
 
-1. Clone the repo and open it in Android Studio Giraffe or newer.
+1. Clone the repo and open it in Android Studio.
 2. Replace the placeholder `API_KEY`, `USER_ID`, and `TOKEN_FOR_USER` in `MainActivity.kt` with values from your Stream dashboard or demo backend.
 3. Run the `app` configuration on an emulator or a device that has Google Play services.
 4. You must run the calls `livestream:livereel1` … `livestream:livereel10` via another platform e.g. React. The calls should be configured as livestreams and be started i.e. `call.goLive()`
