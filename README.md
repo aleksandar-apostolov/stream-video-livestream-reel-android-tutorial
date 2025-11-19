@@ -1,4 +1,4 @@
-# Livestream Reel for Stream Video
+# Livestream Feed for Stream Video
 
 This sample Android project shows how to build a TikTok-style reel that plays a queue of Stream Video livestreams using Jetpack Compose. It boots a `LivestreamReelScreen` backed by the Stream Video Android SDK, connects a demo user, and cycles through a list of call IDs (`livestream:livereel1` … `livestream:livereel10`). 
 
